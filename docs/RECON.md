@@ -8,9 +8,9 @@
 | Publisher | Broderbund Software, 1988 |
 | Authors | Christopher Gross, Lauren Elliott, Gene Portwood |
 | Platform | Macintosh 68k, System 6/7, 512×342 1-bit B&W |
-| Source image | Internet Archive `ShufflepuckCafe4amMacCrack` → `00playable2.dc42` |
+| Source image | `00playable2.dc42` |
 | Format | DiskCopy 4.2, 800 KB (84-byte header + 819200 HFS + 19200 tags) |
-| Provenance note | 4am de-protected crack. The copy-protection check is nopped — a *plus* for recomp (one less trap path to satisfy). Logic is otherwise the stock v1.0. A pristine flux original (`.moof`) exists in the `moofaday_Shufflepuck_Cafe` item if byte-exact code ever matters. |
+| Provenance note | A copy with the protection removed. The copy-protection check is nopped — a *plus* for recomp (one less trap path to satisfy). Logic is otherwise the stock v1.0. A flux image of the original disk would be needed if byte-exact code ever matters. |
 
 The image is a 2-disk set: `00playable.dc42` is the boot **System** disk;
 `00playable2.dc42` holds the game. **Nothing from either disk is committed** —

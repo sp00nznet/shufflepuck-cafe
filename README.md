@@ -63,8 +63,8 @@ the table.*
 ## Getting Started
 
 You need your own copy of *Shufflepuck Cafe* v1.0 as a DiskCopy 4.2 image of
-the game disk (`.dc42`). A v1.0 image is preserved by the community on the
-Internet Archive and Macintosh Garden. Nothing here downloads it for you.
+the game disk (`.dc42`).
+Nothing here downloads it for you.
 
 ### Quick start (Windows)
 
